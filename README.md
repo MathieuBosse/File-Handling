@@ -10,15 +10,6 @@ A Python module for processing various document types including code files, PDFs
 - Type detection and validation
 - Optional dependency handling
 
-## Skills Demonstrated
-
-- File I/O operations in Python
-- Exception handling and error management
-- Type hinting and documentation
-- Modular design with separate handler functions
-- Cross-platform file path handling
-- Logging integration
-
 ## Supported File Types
 
 - **Code Files**: .py, .js, .java, .cpp, .c, .html, .css
@@ -64,4 +55,5 @@ Extracts text content from PDF documents using PyPDFLoader.
 Extracts text content from Word documents using python-docx.
 
 ### get_file_type(file_path: str) -> str
+
 Returns the file type category ('code', 'pdf', 'docx', 'unknown').
